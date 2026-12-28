@@ -1,0 +1,97 @@
+# Fontes, edições e licenças
+
+Cada obra tem sua própria edição, numeração e condições de uso. As notas pessoais, os destaques e as reflexões do aplicativo ficam separados dos textos publicados.
+
+## Bíblia Livre
+
+**Bíblia Livre (BLIVRE)**, edição Textus Receptus, fevereiro de 2018 (versão 2018.2.0). © Diego Santos, Mario Sérgio e Marco Teles. [Projeto Bíblia Livre](https://sites.google.com/site/biblialivre/).
+
+O texto de `biblia.js` pode ser compartilhado e adaptado nos termos da licença [Creative Commons Atribuição 3.0 Brasil (CC BY 3.0 BR)](https://creativecommons.org/licenses/by/3.0/br/). Mantenha os créditos aos autores, a identificação da obra e da versão, os links da fonte e da licença e indique eventuais alterações.
+
+### Procedência
+
+- [Instruções dos autores para atribuição](https://github.com/blivre/BibliaLivre/blob/2018.2.0/README.md)
+- [Edição de fevereiro de 2018](https://github.com/blivre/BibliaLivre/releases/tag/2018.2.0)
+- [Arquivo original bliv-tr_vpl.zip](https://github.com/blivre/BibliaLivre/releases/download/2018.2.0/bliv-tr_vpl.zip), com um versículo por linha
+- SHA-256 do ZIP original — `af8d9876919c4ca67195b8d8adcb9998a63f25ea4509750574ab6a7eedb9e2f1`
+
+### Preparação para o leitor
+
+A edição foi convertida em uma lista de 66 livros com nomes em português, 1.189 capítulos e 31.102 versículos. A posição de cada versículo no capítulo corresponde à numeração do arquivo de origem. Foram inseridos espaços que faltavam após sinais de pontuação ou entre palavras em 634 versículos. A redação e os colchetes da tradução foram preservados. O formato e esses ajustes são de responsabilidade do aplicativo, sem endosso dos tradutores.
+
+## Torá
+
+Os cinco livros da Torá, de Bereshit a Devarim, seguem a edição hebraica [*Tanach with Ta'amei Hamikra*, de Tanach.us, via Sefaria](https://www.sefaria.org/Genesis.1.1?lang=he&vhe=hebrew%7CTanach_with_Ta%27amei_Hamikra&with=About). O texto está em [domínio público](https://www.tanach.us/Pages/License.html). Os 187 capítulos e 5.846 versículos conservam a vocalização e os sinais de cantilação. Os títulos transliterados ajudam na navegação.
+
+Para a leitura em português, o aplicativo relaciona o hebraico a 5.852 versículos da **Bíblia Livre**, edição independente creditada acima. A divisão dos versículos varia em 20 capítulos. Por exemplo, Shemot 20:13 corresponde a Êxodo 20:13–16 e Devarim 5:17 a Deuteronômio 5:17–20. As correspondências orientam a leitura em paralelo, sem pressupor uma tradução literal.
+
+## Alcorão
+
+As duas edições seguem a mesma ordem de 114 suras e 6.236 versículos. O aplicativo conserva os textos e os avisos originais de cada fonte.
+
+**Português.** Tradução dos significados do Alcorão Sagrado pelo Dr. Helmi Nasr, sob supervisão do Centro de Tradução Rawad. [QuranEnc.com, versão 1.4.1](https://quranenc.com/pt/browse/portuguese_nasr), de 23 de fevereiro de 2026. A edição inclui as notas de 1.972 versículos, com os marcadores preservados.
+
+Os [termos do QuranEnc.com](https://quranenc.com/pt#terms) autorizam republicar a tradução sem acréscimos, cortes ou alterações. É preciso manter a identificação da editora, a fonte e a versão, acompanhar as [atualizações](https://quranenc.com/check/portuguese_nasr/v1.4.1-csv.1), adotar a versão mais recente e evitar publicidade imprópria. Encaminhe observações sobre a tradução à [equipe do QuranEnc.com](https://quranenc.com/pt/home/contact_us).
+
+**Árabe.** [*Tanzil Quran Text*, Uthmani 1.1](https://tanzil.net/download/), © 2007–2026 [Tanzil Project](https://tanzil.net/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Foram preservadas a grafia, a pontuação e as marcas de leitura. Os [termos do projeto](https://tanzil.net/docs/Text_License) exigem reprodução literal, crédito com link para o Tanzil e preservação do aviso de direitos autorais em cada arquivo que contenha parte substancial do texto.
+
+## O Evangelho segundo o Espiritismo
+
+Allan Kardec, [terceira edição francesa, de 1866](https://archive.org/details/bub_gb_yfcU9eVzmVMC), em domínio público. A introdução e os 28 capítulos, com 478 itens, seguem a tradução popular de **[Une Sacra (unesacra.com)](https://unesacra.com/pt/ler/espiritismo/evangelho-segundo-o-espiritismo/)**, edição 2, de 26 de dezembro de 2026. O prefácio e a nota que o acompanha foram traduzidos do francês para o aplicativo com auxílio de IA, pois o EPUB da Une Sacra começa na introdução.
+
+O aplicativo ajustou a formatação, retirou a numeração auxiliar do EPUB e separou quatro itens agrupados com os anteriores (VIII.21, XVII.11, XXV.11 e XXVI.10). O item 4 do capítulo XX segue a redação de 1866. Algumas edições o completam com texto de 1864, conforme a nota 7 da [transcrição francesa do Centre Spirite Lyonnais](https://espiritualidades.com.br/artigos/Kardec_Obras/originais_frances_et_obras_traduzidas/Evangile_selon_le_spiritisme_3ed_frances.pdf). O índice de paralelos seleciona 156 intervalos bíblicos citados na obra, considerando a numeração da Bíblia Livre.
+
+A tradução da Une Sacra e a adaptação para leitura no aplicativo seguem a licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br). Ao compartilhar, mantenha o crédito e os links, indique mudanças e distribua as adaptações sob a mesma licença. O uso comercial desta tradução exige autorização adicional.
+
+## Mishná e Talmude Babilônico
+
+O aplicativo inclui o texto-base das duas edições do [catálogo da Sefaria](https://github.com/Sefaria/Sefaria-Export), nos idiomas originais. A preparação converteu a marcação HTML em texto simples, ajustou o espaçamento e acrescentou títulos de navegação. A ordem dos segmentos foi preservada. Não há tradução para o português desses tratados.
+
+**Mishná.** [Edição Romm, Vilna, 1913](https://www.nli.org.il/he/books/NNL_ALEPH001741739), em hebraico, digitalizada pela Sefaria. Domínio público. São 63 tratados, 524 capítulos e 4.187 unidades. Nesta edição, Bikkurim tem três capítulos. Outras edições incluem um quarto.
+
+**Talmude Babilônico.** [*Wikisource Talmud Bavli*](https://he.wikisource.org/wiki/תלמוד_בבלי), em aramaico e hebraico, dos colaboradores da Wikisource em hebraico, via Sefaria. O texto e a adaptação de formato seguem a [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br). Preserve a atribuição, indique alterações e compartilhe adaptações sob a mesma licença.
+
+A edição reúne 37 tratados, 5.349 faces de fólio e 81.793 segmentos. Tamid começa em 25b. Em Nazir, o texto passa de 33a a 34a porque 33b contém apenas comentários dos Tosafot. A edição do aplicativo omite oito figuras editoriais de Eruvin e Sukkah.
+
+## Leitura em diálogo
+
+As nove cenas de estudo, perguntas e atividades de `leituras.js` foram escritas para o aplicativo. Os personagens são fictícios. Os cartões usam a Bíblia Livre e trazem referências às obras do acervo. Três excertos de Kardec (XV.3, X.6 e XXV.2) têm tradução própria do francês e podem diferir da tradução da Une Sacra na leitura integral. Os links para Sefaria, Quran.com e Kardecpedia permitem consultar outras apresentações ou traduções, cujos termos de uso pertencem a cada site.
+
+## Roteiro por acontecimentos
+
+As 837 etapas editoriais reúnem 1.631 partes da Bíblia Livre. Cada uma das 31.102 referências aparece uma vez no percurso. Ao lado dos episódios há passagens de poesia, sabedoria, profecia, instrução e correspondência. A posição dessas leituras indica uma associação editorial com um período ou tema. Não atribui a cada escrito uma data precisa de composição. O texto bíblico de cada passagem mantém a ordem dos versículos. As sinopses são autorais.
+
+- Para ler Reis e Crônicas em paralelo, veja os [quadros de correspondências de Crônicas](https://www.esv.org/resources/esv-global-study-bible/chart-13-02/). Para o pano de fundo dos profetas, consulte o [estudo histórico de Isaías](https://yalebiblestudy.org/wp-content/uploads/2020/07/Isaiah-Historical-Context.pdf) e as introduções a [Ezequiel](https://bible.usccb.org/bible/ezekiel/0) e [Zacarias](https://bible.usccb.org/bible/zechariah/0).
+- Para o paralelo entre os Evangelhos, veja a [harmonia de Ronald J. Frasco](https://providence-bible.org/discipleship-material/harmonies-of-the-gospels-synthesis-of-the-gospels/) e o [estudo de Craig Blomberg](https://www.biblicaltraining.org/learn/foundations/nt101-understanding-the-new-testament/nt101-05-a-harmony-of-the-gospels-part-1).
+- Para o contexto das cartas, consulte as introduções a [1 Tessalonicenses](https://bible.usccb.org/bible/1thessalonians/0), [Gálatas](https://bible.usccb.org/bible/galatians/0) e [Romanos](https://bible.usccb.org/bible/romans/0).
+
+## Dicionário
+
+O glossário de 282 verbetes e 846 exemplos, os complementos identificados como editoriais e as explicações de nomes próprios foram redigidos para esta edição. Os demais exemplos são passagens da Bíblia Livre, com referência individual e licença indicada acima. Exemplos obtidos por busca de formas relacionadas podem ter sentidos diferentes.
+
+A parte geral de VOCAB em vocabulario.js contém definições e traduções em inglês dos [colaboradores do Wikcionário em português](https://pt.wiktionary.org/), extraídas com [Wiktextract por Kaikki](https://kaikki.org/ptwiktionary/). Essa parte é distribuída sob a licença [Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/). Foram selecionados sentidos e traduções, normalizadas grafia, pontuação e capitalização e agrupadas flexões com ajuda de [Simplemma](https://github.com/adbar/simplemma). O campo de origem de cada entrada geral identifica o lema. O link na ficha leva ao verbete e a aba Histórico do verbete identifica os autores. Para consultar o histórico diretamente, use https://pt.wiktionary.org/wiki/LEMA?action=history substituindo LEMA pela palavra. Os verbetes editoriais têm um quinto campo com valor 1.
+
+Os significados gerais são candidatos para leitura e não resolvem automaticamente toda ambiguidade. Algumas palavras raras, flexões e nomes próprios não têm equivalente inglês ou três usos identificados. A consulta local funciona sem internet. Os links de consulta externa só abrem a pedido do leitor.
+
+## Ferramenta de leitura
+
+O aplicativo usa [fflate 0.8.2](https://github.com/101arrowz/fflate), © 2023 Arjun Barrett, para descompactar os textos no dispositivo. A [licença MIT](assets/fflate-LICENSE.txt) acompanha o aplicativo.
+
+## Leitura combinada
+
+A Bíblia Livre continua com seus livros, capítulos e versículos originais. As indicações de leitura são editoriais. Uma ligação pode apontar uma citação, um comentário, um paralelo temático ou outra edição do texto. Tradições distintas podem dar interpretações diferentes ao mesmo episódio. A ausência de um vínculo no índice significa apenas que o aplicativo ainda não registrou um paralelo.
+
+As cinco obras integrais têm 435 ligações com a Bíblia Livre. Os 156 intervalos de citações em Kardec foram associados a itens do próprio capítulo para leitura em contexto. Outros 31 vínculos temáticos trazem uma explicação separada do texto da obra. A lista inclui 32 paralelos com o Alcorão, 11 com a Mishná e 9 com o Talmude Babilônico, além de 196 intervalos de correspondência entre a Bíblia Livre e os 187 capítulos da Torá. Diferenças de numeração entre as edições podem dividir um capítulo em mais de um intervalo.
+
+As referências em `ligacoes.js`, `indice.js` e `acervo.js` apontam para as mesmas edições identificadas acima. Os cartões exibem a origem e permitem abrir o capítulo inteiro. Para as interpretações espíritas, a citação na obra e os outros itens indicados podem ser expandidos. A voz local em português lê o trecho principal de cada cartão de Kardec e do Alcorão. Textos em hebraico ficam disponíveis para leitura visual.
+
+## Ensinamentos
+
+Estas quatro coleções reúnem 48 estudos em português escritos para Bíblia em Comum. Somados aos 435 vínculos das obras, são 483 ligações editoriais. Diferentes estudos podem comentar uma mesma passagem. Cada estudo ocupa uma página contínua, localiza a passagem bíblica e termina com uma proposta de reflexão. O texto de cada estudo é uma síntese editorial. As palavras de um mestre, um registro histórico, uma interpretação religiosa e a aplicação sugerida pelo aplicativo têm origens distintas.
+
+- **Buda**. Doze estudos sobre versos do Dhammapada. [SuttaCentral](https://suttacentral.net/dhp1-20/en/buddharakkhita?lang=en) reúne traduções em inglês organizadas por capítulos e versos.
+- **Mahatma Gandhi**. Doze episódios de sua autobiografia. No [capítulo 20 da parte I](https://www.mkgandhi.org/autobio/chap20.php), o próprio Gandhi comenta a leitura do Sermão do Monte. Os demais paralelos bíblicos são propostas de estudo do aplicativo.
+- **Rastafári e Haile Selassie I**. Doze estudos distinguem a história do movimento jamaicano, suas práticas e interpretações e as posições do imperador da Etiópia. Ver o [verbete de Susannah Crockford](https://www.cdamm.org/articles/rastafari) e a [entrevista a Bill McNeil](https://jamaicans.com/emperor-haile-selassies-denial-of-being-the-messiah-jesus-christ/).
+- **Confúcio**. Doze estudos sobre os [Analectos, na edição de James Legge](https://en.wikisource.org/wiki/The_Chinese_Classics/Volume_1/Confucian_Analects). A numeração segue os capítulos dessa edição. Outras edições podem numerar os diálogos de maneira diferente.
+
+As referências individuais estão em `ensinamentos.js` e no leitor. O estudo e o texto bíblico ficam disponíveis sem conexão depois da instalação ou da preparação do cache. Consultar os links externos exige conexão. As fontes externas estão principalmente em inglês.
