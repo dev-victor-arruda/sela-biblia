@@ -43,6 +43,14 @@ O aplicativo ajustou a formatação, retirou a numeração auxiliar do EPUB e se
 
 A tradução da Une Sacra e a adaptação para leitura no aplicativo seguem a licença [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br). Ao compartilhar, mantenha o crédito e os links, indique mudanças e distribua as adaptações sob a mesma licença. O uso comercial desta tradução exige autorização adicional.
 
+## O Livro dos Espíritos
+
+Allan Kardec, Paris, 1857. A versão em português segue a [segunda edição francesa de 1860](https://fr.wikisource.org/wiki/Le_Livre_des_Esprits/Texte_entier), em domínio público. Usamos as 32 seções do [EPUB da Une Sacra](https://unesacra.com/downloads/espiritismo/livro-dos-espiritos/livro-dos-espiritos-pt-unesacra-com.epub), edição 2 de 26 de dezembro de 2026. O texto inclui a introdução, os prolegômenos, os 29 capítulos dos quatro livros e a conclusão. O SHA-256 do arquivo de origem é `f07c7aec170117af2318b42c1bb1984070309601314e8d0d90c09bc379d6ad77`.
+
+O leitor separa os subtítulos e parágrafos em 3.592 blocos. A numeração dos itens em prosa 59, 100 a 113, 257, 455 e 872 foi restabelecida a partir da edição francesa. A passagem do item 1010 ao 1012 segue essa edição. O índice de `espiritos.js` aponta para os 1.018 itens numerados em `assets/obra-espiritos.js`. A numeração interna de listas e de seções da introdução e da conclusão foi diferenciada para evitar referências ambíguas.
+
+Tradução popular de **[Une Sacra (unesacra.com)](https://unesacra.com/pt/ler/espiritismo/livro-dos-espiritos/)**. Tradução e adaptação para o leitor sob [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br). Mantenha a atribuição e os links, identifique as alterações e compartilhe adaptações sob a mesma licença. O uso comercial desta tradução exige autorização adicional.
+
 ## Mishná e Talmude Babilônico
 
 O aplicativo inclui o texto-base das duas edições do [catálogo da Sefaria](https://github.com/Sefaria/Sefaria-Export), nos idiomas originais. A preparação converteu a marcação HTML em texto simples, ajustou o espaçamento e acrescentou títulos de navegação. A ordem dos segmentos foi preservada. Não há tradução para o português desses tratados.
@@ -81,13 +89,15 @@ O aplicativo usa [fflate 0.8.2](https://github.com/101arrowz/fflate), © 2023 Ar
 
 A Bíblia Livre continua com seus livros, capítulos e versículos originais. As indicações de leitura são editoriais. Uma ligação pode apontar uma citação, um comentário, um paralelo temático ou outra edição do texto. Tradições distintas podem dar interpretações diferentes ao mesmo episódio. A ausência de um vínculo no índice significa apenas que o aplicativo ainda não registrou um paralelo.
 
-As cinco obras integrais têm 435 ligações com a Bíblia Livre. Os 156 intervalos de citações em Kardec foram associados a itens do próprio capítulo para leitura em contexto. Outros 31 vínculos temáticos trazem uma explicação separada do texto da obra. A lista inclui 32 paralelos com o Alcorão, 11 com a Mishná e 9 com o Talmude Babilônico, além de 196 intervalos de correspondência entre a Bíblia Livre e os 187 capítulos da Torá. Diferenças de numeração entre as edições podem dividir um capítulo em mais de um intervalo.
+As seis obras integrais têm 461 ligações com a Bíblia Livre. Há 26 aproximações editoriais de questões de O Livro dos Espíritos com temas bíblicos. Os 156 intervalos de citações em Kardec foram associados a itens do próprio capítulo para leitura em contexto. Outros 31 vínculos temáticos trazem uma explicação separada do texto da obra. A lista inclui 32 paralelos com o Alcorão, 11 com a Mishná e 9 com o Talmude Babilônico, além de 196 intervalos de correspondência entre a Bíblia Livre e os 187 capítulos da Torá. Diferenças de numeração entre as edições podem dividir um capítulo em mais de um intervalo.
 
-As referências em `ligacoes.js`, `indice.js` e `acervo.js` apontam para as mesmas edições identificadas acima. Os cartões exibem a origem e permitem abrir o capítulo inteiro. Para as interpretações espíritas, a citação na obra e os outros itens indicados podem ser expandidos. A voz local em português lê o trecho principal de cada cartão de Kardec e do Alcorão. Textos em hebraico ficam disponíveis para leitura visual.
+As referências em `ligacoes.js`, `indice.js`, `unir.js` e `acervo.js` apontam para as mesmas edições identificadas acima. Os cartões exibem a origem e permitem abrir o capítulo inteiro. Para as interpretações espíritas, a citação na obra e os outros itens indicados podem ser expandidos. A voz local em português lê o trecho principal de cada cartão de Kardec e do Alcorão. Textos em hebraico ficam disponíveis para leitura visual.
+
+Quando outra obra é escolhida como principal, o leitor aproxima textos que compartilham um intervalo de referência. Essa aproximação indica um ponto de comparação. Cada autor ou tradição pode dar respostas diferentes à questão. As ligações são parciais e respeitam as divisões das edições de origem.
 
 ## Ensinamentos
 
-Estas sete coleções reúnem 57 estudos em português escritos para Bíblia em Comum. Somados aos 435 vínculos das obras, são 492 ligações editoriais. Diferentes estudos podem comentar uma mesma passagem. Cada estudo ocupa uma página contínua, localiza a passagem bíblica e termina com uma proposta de reflexão. O texto de cada estudo é uma síntese editorial. As palavras de um mestre, um registro histórico, uma interpretação religiosa e a aplicação sugerida pelo aplicativo têm origens distintas.
+Estas sete coleções reúnem 57 estudos em português escritos para Bíblia em Comum. Somados aos 461 vínculos das obras, são 518 ligações editoriais. Diferentes estudos podem comentar uma mesma passagem. Cada estudo ocupa uma página contínua, localiza a passagem bíblica e termina com uma proposta de reflexão. O texto de cada estudo é uma síntese editorial. As palavras de um mestre, um registro histórico, uma interpretação religiosa e a aplicação sugerida pelo aplicativo têm origens distintas.
 
 - **Buda**. Doze estudos sobre versos do Dhammapada. [SuttaCentral](https://suttacentral.net/dhp1-20/en/buddharakkhita?lang=en) reúne traduções em inglês organizadas por capítulos e versos.
 - **Mahatma Gandhi**. Doze episódios de sua autobiografia. No [capítulo 20 da parte I](https://www.mkgandhi.org/autobio/chap20.php), o próprio Gandhi comenta a leitura do Sermão do Monte. Os demais paralelos bíblicos são propostas de estudo do aplicativo.
