@@ -96,7 +96,7 @@ As 837 etapas editoriais reúnem 1.631 partes da Bíblia Livre. Cada uma das 31.
 
 ## Dicionário
 
-A versão 0.20.0 oferece 759 verbetes editoriais por lema, cada um com três exemplos de uso, equivalentes em inglês e palavras ou expressões próximas em português. `glossario.js` reúne 484 entradas, incluindo vocabulário de Luiz Gama, termos rastafáris como ital, grafias antigas, flexões e termos bíblicos. As demais vêm de `TERMOS` em `vocabulario.js`. Os exemplos autorais foram criados para estudo. Os exemplos com referência vêm das edições identificadas neste arquivo e conservam os respectivos créditos.
+A versão 0.21.0 oferece 906 verbetes editoriais por lema, cada um com três exemplos de uso, equivalentes em inglês e palavras ou expressões próximas em português. `glossario.js` reúne 631 entradas, incluindo vocabulário de Luiz Gama, termos rastafáris como ital, grafias antigas, flexões e termos bíblicos. As demais vêm de `TERMOS` em `vocabulario.js`. Os exemplos autorais foram criados para estudo. Os exemplos com referência vêm das edições identificadas neste arquivo e conservam os respectivos créditos.
 
 A parte geral de VOCAB em vocabulario.js contém definições e traduções em inglês dos [colaboradores do Wikcionário em português](https://pt.wiktionary.org/), extraídas com [Wiktextract por Kaikki](https://kaikki.org/ptwiktionary/). Essa parte é distribuída sob a licença [Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/). Foram selecionados sentidos e traduções, normalizadas grafia, pontuação e capitalização e agrupadas flexões com ajuda de [Simplemma](https://github.com/adbar/simplemma). O campo de origem de cada entrada geral identifica o lema. O link na ficha leva ao verbete e a aba Histórico do verbete identifica os autores. Para consultar o histórico diretamente, use https://pt.wiktionary.org/wiki/LEMA?action=history substituindo LEMA pela palavra. Os verbetes editoriais têm um quinto campo com valor 1.
 
@@ -104,7 +104,17 @@ O complemento local `assets/lexico.js` contém formas e acepções dos colaborad
 
 As relações de sinonímia combinam propostas editoriais e grupos de palavras do [OpenWN-PT](https://github.com/own-pt/openWordnet-PT), de Valeria de Paiva, Alexandre Rademaker e colaboradores, na distribuição [Open Multilingual Wordnet 1.4](https://github.com/nltk/nltk_data/blob/gh-pages/packages/corpora/omw-1.4.zip). A edição portuguesa usada e a adaptação dessas listas conservam a licença [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Selecionamos grupos curtos e, quando havia vários sentidos, buscamos concordância com os dados lexicais. Alguns equivalentes são paráfrases. Nomes, termos técnicos e flexões raras podem ter ficha parcial. Uma palavra com diversos significados pode exigir conferência no contexto. As consultas externas só abrem a pedido do leitor.
 
-Os verbetes editoriais novos priorizam o sentido na leitura, distinguindo termos semelhantes de sinônimos exatos. A cobertura geral ainda é parcial; quando faltar um sentido, tradução, aproximação ou exemplos, o leitor preserva essa indicação e oferece consulta externa.
+O índice cobre 53.657 grafias nos textos em português desta edição. Encontramos definição, equivalente em inglês, palavras relacionadas e três exemplos para 27.099 grafias, presentes em 1.626.639 das 1.767.302 ocorrências. Nas outras 26.558 grafias ainda falta pelo menos um campo. A conferência automática verifica a presença dos campos e das referências. A acepção e os termos relacionados podem variar conforme a passagem. As 2.341 fichas de nomes bíblicos têm tratamento próprio.
+
+### Nomes bíblicos
+
+As fichas de pessoas e lugares cruzam grafias, referências e relações indicadas pelas fontes abaixo com as ocorrências na Bíblia Livre. Os registros foram selecionados, traduzidos para o português, agrupados por grafia e resumidos para o aplicativo. O trabalho combina identificação automática e revisão editorial de nomes frequentes. As referências exemplificam o uso do nome. Uma mesma grafia pode designar pessoas ou lugares diferentes, e os nomes relacionados podem apenas ocorrer juntos em um versículo.
+
+- Fred Guth, [Atlas Biblica — Open Reference Data](https://github.com/Gutenback/atlas-biblica-data), conjuntos de nomes e lugares [na revisão utilizada](https://huggingface.co/datasets/fredguth/atlas-biblica/tree/6632c46fb3b52c79cca5e90ccfc7512871b38faa/data). O índice de grafias considera a Almeida Revista e Corrigida. Consulte os [créditos das bases de origem](https://github.com/Gutenback/atlas-biblica-data/blob/main/ATTRIBUTION.md).
+- STEPBible.org, com base no trabalho de Tyndale House, Cambridge. [TIPNR — Translators Individualised Proper Names with all References](https://github.com/STEPBible/STEPBible-Data/tree/079db44a434e7f2bf5e33f95058e43d7437be92b/Proper%20Nouns). Referências, categorias, períodos e vínculos familiares.
+- [OpenBible.info, Bible Geocoding Data](https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f), para a classificação dos lugares no Atlas Biblica.
+
+Essas três bases são oferecidas sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Os exemplos de uso extraídos da Bíblia Livre conservam a edição, os créditos e a licença [CC BY 3.0 BR](https://creativecommons.org/licenses/by/3.0/br/) indicados na seção da obra.
 
 ## Falas e citações
 
