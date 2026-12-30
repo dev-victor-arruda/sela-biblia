@@ -96,7 +96,7 @@ As 837 etapas editoriais reúnem 1.631 partes da Bíblia Livre. Cada uma das 31.
 
 ## Dicionário
 
-A versão 0.19.0 oferece 527 verbetes editoriais ativos, cada um com três exemplos de uso, equivalentes em inglês e palavras ou expressões próximas em português. `glossario.js` reúne 248 entradas, incluindo revisões de Salmo, Mishná e Talmude. As demais vêm de `TERMOS` em `vocabulario.js`. Os exemplos autorais foram criados para estudo. Os exemplos com referência vêm das edições identificadas neste arquivo e conservam os respectivos créditos.
+A versão 0.20.0 oferece 759 verbetes editoriais por lema, cada um com três exemplos de uso, equivalentes em inglês e palavras ou expressões próximas em português. `glossario.js` reúne 484 entradas, incluindo vocabulário de Luiz Gama, termos rastafáris como ital, grafias antigas, flexões e termos bíblicos. As demais vêm de `TERMOS` em `vocabulario.js`. Os exemplos autorais foram criados para estudo. Os exemplos com referência vêm das edições identificadas neste arquivo e conservam os respectivos créditos.
 
 A parte geral de VOCAB em vocabulario.js contém definições e traduções em inglês dos [colaboradores do Wikcionário em português](https://pt.wiktionary.org/), extraídas com [Wiktextract por Kaikki](https://kaikki.org/ptwiktionary/). Essa parte é distribuída sob a licença [Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/). Foram selecionados sentidos e traduções, normalizadas grafia, pontuação e capitalização e agrupadas flexões com ajuda de [Simplemma](https://github.com/adbar/simplemma). O campo de origem de cada entrada geral identifica o lema. O link na ficha leva ao verbete e a aba Histórico do verbete identifica os autores. Para consultar o histórico diretamente, use https://pt.wiktionary.org/wiki/LEMA?action=history substituindo LEMA pela palavra. Os verbetes editoriais têm um quinto campo com valor 1.
 
@@ -104,7 +104,11 @@ O complemento local `assets/lexico.js` contém formas e acepções dos colaborad
 
 As relações de sinonímia combinam propostas editoriais e grupos de palavras do [OpenWN-PT](https://github.com/own-pt/openWordnet-PT), de Valeria de Paiva, Alexandre Rademaker e colaboradores, na distribuição [Open Multilingual Wordnet 1.4](https://github.com/nltk/nltk_data/blob/gh-pages/packages/corpora/omw-1.4.zip). A edição portuguesa usada e a adaptação dessas listas conservam a licença [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Selecionamos grupos curtos e, quando havia vários sentidos, buscamos concordância com os dados lexicais. Alguns equivalentes são paráfrases. Nomes, termos técnicos e flexões raras podem ter ficha parcial. Uma palavra com diversos significados pode exigir conferência no contexto. As consultas externas só abrem a pedido do leitor.
 
+Os verbetes editoriais novos priorizam o sentido na leitura, distinguindo termos semelhantes de sinônimos exatos. A cobertura geral ainda é parcial; quando faltar um sentido, tradução, aproximação ou exemplos, o leitor preserva essa indicação e oferece consulta externa.
+
 ## Falas e citações
+
+A marcação conserva as aspas e a pontuação da edição quando já existem, inclusive em falas sucessivas de Lucas 8. A opção independente Negrito inteligente usa um índice editorial seletivo de expressões e termos: não é um sistema semântico infalível, nem modifica os textos, cópia ou narração.
 
 A apresentação opcional usa marcas de discurso da Bíblia Livre, uma revisão específica de João 8 e uma seleção adaptada do [MACULA Quotation and Speaker Data](https://github.com/Clear-Bible/speaker-quotations), © 2023 Clear Bible, Inc., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). As referências de `Clear-Aligned-Projections.tsv` foram filtradas, os nomes foram traduzidos e os sinais visuais foram ajustados à redação portuguesa. Os indicadores são editoriais, podem conter imprecisões e não determinam os limites de toda citação. O texto original continua intacto.
 
