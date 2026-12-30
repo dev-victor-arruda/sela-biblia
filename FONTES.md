@@ -96,11 +96,43 @@ As 837 etapas editoriais reúnem 1.631 partes da Bíblia Livre. Cada uma das 31.
 
 ## Dicionário
 
-O glossário de 282 verbetes e 846 exemplos, os complementos identificados como editoriais e as explicações de nomes próprios foram redigidos para esta edição. Os demais exemplos são passagens da Bíblia Livre, com referência individual e licença indicada acima. Exemplos obtidos por busca de formas relacionadas podem ter sentidos diferentes.
+A versão 0.19.0 oferece 527 verbetes editoriais ativos, cada um com três exemplos de uso, equivalentes em inglês e palavras ou expressões próximas em português. `glossario.js` reúne 248 entradas, incluindo revisões de Salmo, Mishná e Talmude. As demais vêm de `TERMOS` em `vocabulario.js`. Os exemplos autorais foram criados para estudo. Os exemplos com referência vêm das edições identificadas neste arquivo e conservam os respectivos créditos.
 
 A parte geral de VOCAB em vocabulario.js contém definições e traduções em inglês dos [colaboradores do Wikcionário em português](https://pt.wiktionary.org/), extraídas com [Wiktextract por Kaikki](https://kaikki.org/ptwiktionary/). Essa parte é distribuída sob a licença [Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/). Foram selecionados sentidos e traduções, normalizadas grafia, pontuação e capitalização e agrupadas flexões com ajuda de [Simplemma](https://github.com/adbar/simplemma). O campo de origem de cada entrada geral identifica o lema. O link na ficha leva ao verbete e a aba Histórico do verbete identifica os autores. Para consultar o histórico diretamente, use https://pt.wiktionary.org/wiki/LEMA?action=history substituindo LEMA pela palavra. Os verbetes editoriais têm um quinto campo com valor 1.
 
-Os significados gerais são candidatos para leitura e não resolvem automaticamente toda ambiguidade. Algumas palavras raras, flexões e nomes próprios não têm equivalente inglês ou três usos identificados. A consulta local funciona sem internet. Os links de consulta externa só abrem a pedido do leitor.
+O complemento local `assets/lexico.js` contém formas e acepções dos colaboradores do [Wikcionário em português](https://kaikki.org/ptwiktionary/rawdata.html) e equivalentes em inglês dos colaboradores do [Wiktionary em inglês](https://kaikki.org/dictionary/Portuguese/index.html), extraídos via Kaikki e Wiktextract e adaptados sob [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Selecionamos sentidos, agrupamos flexões com Simplemma e abreviamos traduções. Consulte o histórico do lema em https://pt.wiktionary.org/wiki/LEMA?action=history ou https://en.wiktionary.org/wiki/LEMA?action=history. A ficha liga às duas edições.
+
+As relações de sinonímia combinam propostas editoriais e grupos de palavras do [OpenWN-PT](https://github.com/own-pt/openWordnet-PT), de Valeria de Paiva, Alexandre Rademaker e colaboradores, na distribuição [Open Multilingual Wordnet 1.4](https://github.com/nltk/nltk_data/blob/gh-pages/packages/corpora/omw-1.4.zip). A edição portuguesa usada e a adaptação dessas listas conservam a licença [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Selecionamos grupos curtos e, quando havia vários sentidos, buscamos concordância com os dados lexicais. Alguns equivalentes são paráfrases. Nomes, termos técnicos e flexões raras podem ter ficha parcial. Uma palavra com diversos significados pode exigir conferência no contexto. As consultas externas só abrem a pedido do leitor.
+
+## Falas e citações
+
+A apresentação opcional usa marcas de discurso da Bíblia Livre, uma revisão específica de João 8 e uma seleção adaptada do [MACULA Quotation and Speaker Data](https://github.com/Clear-Bible/speaker-quotations), © 2023 Clear Bible, Inc., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). As referências de `Clear-Aligned-Projections.tsv` foram filtradas, os nomes foram traduzidos e os sinais visuais foram ajustados à redação portuguesa. Os indicadores são editoriais, podem conter imprecisões e não determinam os limites de toda citação. O texto original continua intacto.
+
+O conjunto MACULA inclui dados de [Glyssen](https://github.com/sillsdev/Glyssen). Segue a licença original.
+
+```text
+The MIT License (MIT)
+
+Copyright (c) 2014-2020 SIL LSDev and Faith Comes By Hearing
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
 
 ## Ferramenta de leitura
 
