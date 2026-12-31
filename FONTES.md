@@ -96,7 +96,7 @@ As 837 etapas editoriais reúnem 1.631 partes da Bíblia Livre. Cada uma das 31.
 
 ## Dicionário
 
-A edição 0.23.0 cobre as 53.687 grafias dos textos em português indexados nesta prévia, que somam 1.768.492 ocorrências. Cada grafia leva a uma definição em português, um equivalente em inglês, três exemplos de uso e sinônimos ou expressões próximas. Para nomes e lugares, a ficha informa variantes ou termos relacionados. O índice agrupa flexões e conserva as grafias das edições. A conferência automática verifica os campos e a presença da palavra ou de uma de suas formas nos três exemplos distintos. Uma mesma palavra pode ter outras acepções. Nem todos os sentidos foram revistos individualmente.
+A edição 0.24.0 cobre as 53.770 grafias dos textos em português indexados nesta prévia, que somam 1.772.181 ocorrências. Cada grafia leva a uma definição em português, um equivalente em inglês, três exemplos de uso e sinônimos ou expressões próximas. Para nomes e lugares, a ficha informa variantes ou termos relacionados. O índice agrupa flexões e conserva as grafias das edições. A conferência automática verifica os campos e a presença da palavra ou de uma de suas formas nos três exemplos distintos. Uma mesma palavra pode ter outras acepções. Nem todos os sentidos foram revistos individualmente.
 
 O glossário editorial está em `glossario.js` e `vocabulario.js`. O pacote `assets/lexico.js` acrescenta a parte geral, grafias antigas, transcrições e termos das tradições estudadas. As definições e traduções foram selecionadas e adaptadas com auxílio de ferramentas de análise linguística e IA. As consultas externas são opcionais.
 
@@ -212,12 +212,56 @@ As ilustrações de **Quem é quem** foram produzidas para o aplicativo com aux�
 
 ## Ensinamentos
 
+As três coleções da prévia 0.24.0 identificam a fonte de cada estudo. As falas de Nina Simone, Mahalia Jackson e Martin Luther King Jr. aparecem em tradução livre do inglês. As falas de Gil estão em português. As aproximações bíblicas são editoriais. Os estudos não incluem letras ou gravações.
+
+### Nina Simone
+
+A primeira fila do recital vem do depoimento de Nina a Rob Lemkin. A idade exata varia entre os relatos e foi omitida. A apresentação em homenagem a Martin Luther King Jr. identifica Gene Taylor como compositor.
+
+- [Nina Simone · Biografia oficial](https://www.ninasimone.com/biography/)
+- [Smithsonian · A infância em Tryon, 2019](https://www.smithsonianmag.com/smart-news/new-campaign-hopes-save-nina-simones-childhood-home-180972644/)
+- [Adam Shatz · The New York Review of Books, 2016](https://www.nybooks.com/articles/2016/03/10/fierce-courage-nina-simone/)
+- [Vanity Fair · Depoimento de Nina Simone publicado em 2015](https://www.vanityfair.com/video/watch/nina-simone-civil-rights-movement)
+- [NPR · A homenagem a Martin Luther King Jr., 1968](https://www.northcountrypublicradio.org/news/npr/89418339/why-remembering-nina-simone-s-tribute-to-the-rev-martin-luther-king-jr)
+- [Hit Parader · Entrevista a Jim Delehant, 1969](https://boscarol.ninasimone.com/pages/nina/interviews/1969_parader.html)
+- [Ronnie Scott’s · Entrevista a Rob Lemkin, 1984](https://boscarol.ninasimone.com/pages/nina/interviews/ronnie1984.html)
+- [The Katz Tapes · Entrevista de 1992](https://thekatztapes.library.northeastern.edu/nina-simone-1992/)
+
+### Gilberto Gil
+
+As palavras de Gil sobre o Deus desconhecido vêm do comentário à composição. A comparação com o discurso de Paulo em Atenas é da equipe. O estudo sobre o luto usa o discurso de posse de 2022 na Academia Brasileira de Letras.
+
+- [Academia Brasileira de Letras · Biografia](https://www.academia.org.br/academicos/gilberto-gil/biografia)
+- [Academia Brasileira de Letras · Cadeira 20](https://www.academia.org.br/academicos/gilberto-gil)
+- [Gilberto Gil · Comentários à faixa 10 de A gente precisa ver o luar](https://gilbertogil.com.br/discografia/a-gente-precisa-ver-o-luar/)
+- [Instituto Gilberto Gil · Gilberto Gil e Luiz Gonzaga](https://artsandculture.google.com/story/gilberto-gil-e-luiz-gonzaga-instituto-gilberto-gil/rQVRWUdWq2SJgw?hl=pt-BR)
+- [Instituto Gilberto Gil · Cárcere e exílio de Gil](https://artsandculture.google.com/story/ZgWB2EJIc5zTLQ?hl=pt-BR)
+- [Instituto Gilberto Gil · A religiosidade em Gilberto Gil](https://artsandculture.google.com/story/a-religiosidade-em-gilberto-gil-vejo-religi%C3%A3o-como-cultura/ggWBLoiKx8JrnA?hl=pt-BR)
+- [Folha de S.Paulo · Posse no Ministério da Cultura, 2003](https://www1.folha.uol.com.br/folha/brasil/ult96u44344.shtml)
+- [Veja · Entrevista a Lucas Almeida, 2018](https://veja.abril.com.br/cultura/gilberto-gil-rebate-pedidos-por-ditadura-falta-de-conhecimento/)
+- [Academia Brasileira de Letras · Discurso de posse, 2022](https://www.academia.org.br/academicos/gilberto-gil/discurso-de-posse)
+- [Estado de Minas · Entrevista a José Carlos Vieira, 2025](https://www.em.com.br/cultura/2025/05/7155835-gilberto-gil-foi-a-juventude-que-me-trouxe-ate-aqui.html)
+- [gshow · Global Citizen Amazônia, 2025](https://gshow.globo.com/google/amp/festivais/global-citizen/noticia/gilberto-gil-fala-de-ativismo-ambiental-durante-o-global-citizen-amazonia-vai-ter-que-ser-ate-o-fim-da-vida.ghtml)
+
+### Mahalia Jackson
+
+As recordações da infância e da prática musical foram conferidas na transcrição de 1955 da Universidade Tulane e nas entrevistas de época. A fala sobre a Marcha de 1963 é de Martin Luther King Jr., em carta à cantora.
+
+- [King Institute, Stanford · Mahalia Jackson](https://kinginstitute.stanford.edu/jackson-mahalia)
+- [Universidade Tulane · Entrevista de 26 de julho de 1955 (PDF)](https://musicrising.tulane.edu/wp-content/uploads/sites/3/2018/07/m.jackson-7-26-1955.pdf)
+- [DownBeat · Entrevista a Studs Terkel, 11 de dezembro de 1958](https://downbeat.com/archives/detail/mahalia-jackson-finds-her-way)
+- [TIME · Gospel with a Bounce, 4 de outubro de 1954](https://time.com/archive/6795020/music-gospel-with-a-bounce/)
+
+### Bob Marley
+
 **Bob Marley · Jamaica, 1945–1981.** Os estudos distinguem as palavras do cantor, suas interpretações bíblicas e as aproximações editoriais. As falas entre aspas são traduções livres de trechos curtos. A coletânea não inclui gravações nem letras. O retrato é uma ilustração criada para o aplicativo.
 
 - Entrevistas e depoimentos em [Hot Press · Niall Stokes, 1978](https://www.hotpress.com/music/remembering-bob-marley-read-his-1978-interview-with-hot-press-23084497), [Reggae Vibes · Jeff Cathrow, 1978](https://www.reggae-vibes.com/articles/interview/2014/01/1978-interview-bob-marley/), [High Times · Entrevista de 1976](https://hightimes.com/from-the-vault/from-the-vault-this-man-is-seeing-god-the-lost-bob-marley-interview-1976/), [Billboard · The Business of Bob, p. 15 (PDF)](https://www.worldradiohistory.com/Archive-All-Music/Billboard/00s/2010/BB-2010-02-12.pdf#page=16), [Bob Marley: Legend · Viagens à África](https://artsandculture.google.com/story/adventures-in-africa-bob-marley-legend/DAXR9XBG1Zl5tg?hl=en).
 - Vida e contexto em [Bob Marley · Biografia oficial](https://www.bobmarley.com/history/), [Bob Marley: Legend · O concerto pela paz](https://artsandculture.google.com/story/mwVhp_2UOhlaIA), [The Guardian · O documentário Marley](https://www.theguardian.com/film/2012/apr/18/marley-review), [The Guardian · Corner Stone e o Salmo 118](https://www.theguardian.com/books/2017/aug/14/so-much-things-say-oral-history-bob-marley-roger-steffens-review).
 
-As 29 coleções reúnem 386 estudos. Outros 246 estão vinculados diretamente às obras. O catálogo reúne os 632 estudos em português, com passagens dos 66 livros. A edição 0.18.0 acrescenta 343 estudos, 97 na Gita e 246 nas demais obras. Diferentes estudos podem comentar uma mesma passagem. No complemento aparece a síntese. O estudo completo situa a passagem bíblica e desenvolve a comparação. Os estudos combinam comentários editoriais e trechos breves identificados como citações. As palavras de um mestre, um registro histórico, uma interpretação religiosa e a aplicação sugerida pelo aplicativo têm origens distintas.
+### Acervo e outras fontes
+
+As 32 coleções reúnem 422 estudos. Outros 246 estão vinculados diretamente às obras. O catálogo reúne os 668 estudos em português, com passagens dos 66 livros. A edição 0.18.0 acrescenta 343 estudos, 97 na Gita e 246 nas demais obras. Diferentes estudos podem comentar uma mesma passagem. No complemento aparece a síntese. O estudo completo situa a passagem bíblica e desenvolve a comparação. Os estudos combinam comentários editoriais e trechos breves identificados como citações. As palavras de um mestre, um registro histórico, uma interpretação religiosa e a aplicação sugerida pelo aplicativo têm origens distintas.
 
 - **Krishna e Arjuna**. 115 estudos de Bíblia em Comum com referências a 300 versos distintos da Bhagavad Gita, identificada acima. Os paralelos com a Bíblia são escolhas editoriais.
 - **14º Dalai Lama**. Tenzin Gyatso comenta Mateus 5:43–48 em [The Good Heart, capítulo 2](https://beezone.com/current/dlgdhrtbk.html). Os demais estudos usam reflexões públicas, como [a relação entre o ambiente e os direitos humanos](https://www.dalailama.com/messages/environment/clean-environment).
